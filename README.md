@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Your Name
 
-<!--
-**michaeljupp/michaeljupp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software, experiment with AI, and enjoy turning ideas into useful products.
 
-Here are some ideas to get you started:
+## About me
+- Machine learning and AI
+- Python, TypeScript, and cloud deployment
+- Open to collaboration and research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- Project 1 — one-line description
+- Project 2 — one-line description
+
+## Contact
+- GitHub: https://github.com/yourusername
+- LinkedIn: your-linkedin-link
